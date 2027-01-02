@@ -1,4 +1,6 @@
-import JSP000065.Main
+module
+
+public import JSP000065.Main
 
 #print axioms Erdos36.erdos_36
 #print axioms Erdos36.erdos_36.variants.exists

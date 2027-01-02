@@ -1,0 +1,21 @@
+{
+  "challenge_module": "JSP000065Challenge",
+  "solution_module": "JSP000065Solution",
+  "theorem_names": [
+    "Erdos36.erdos_36",
+    "Erdos36.erdos_36.variants.exists",
+    "Erdos36.erdos_36_answer_le_upper",
+    "Erdos36.erdos_36_upper_exact",
+    "Erdos36.erdos_36.variants.upper",
+    "Erdos36.minimum_overlap.variants.upper.haugland_2022",
+    "Erdos36.minimum_overlap.variants.upper.haugland_1996",
+    "Erdos36.minimum_overlap.variants.upper.MRS_1956",
+    "Erdos36.minimum_overlap.variants.upper.erdos_1955"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

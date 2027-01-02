@@ -1,0 +1,70 @@
+version: "v0.4"
+
+project:
+  name: "Erdős Problem #36: Minimum Overlap Constant and Certified Upper Bound"
+  description: >-
+    A self-contained Lean 4 formalization of Erdős Problem #36 (the Minimum Overlap Problem).
+    For balanced partitions A ∪ B = {1, ..., 2N}, let M(N) denote the minimum over all such
+    partitions of max_k |{(a, b) ∈ A × B : a - b = k}|. We prove that M(N) / N converges to
+    Henriksson's explicit dyadic integer-grid series erdos_36.answer, establish the certified
+    rational upper bound limsup M(N) / N ≤ 18284347037 / 48000000000 < 0.380924 (improving on
+    Haugland 2022), and deduce the historical upper bounds of Erdős (1955), Moser–Riddell–Swierczkowski
+    (1956), Haugland (1996), and Haugland (2022). Core definitions and seven theorem statements
+    derive from FormalConjectures/ErdosProblems/36.lean (supplying explicit answers for erdos_36
+    and erdos_36.variants.upper), alongside two auxiliary bound theorems; the verified Solution
+    proofs use zero sorry placeholders and strictly standard Lean axioms.
+  authors: ["meishijin10086"]
+  responsible_maintainers: ["meishijin10086"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["11B75", "05D99"]
+
+sources:
+  - title: "The Erdős minimum overlap constant"
+    authors: ["Adam Henriksson"]
+    id: "https://zenodo.org/records/24968876"
+    type: "paper"
+    location: "Zenodo record 24968876 (v1.1), Theorem 1 and Sections 4-5"
+    relationship: formalizes
+    note: >-
+      Formalizes the dyadic integer-grid series representation of the minimum overlap constant
+      and the finite step-function upper bound reduction.
+    author_endorsement: "not-contacted"
+  - title: "Some remarks on number theory"
+    authors: ["Paul Erdős"]
+    id: "https://users.renyi.hu/~p_erdos/1955-13.pdf"
+    type: "paper"
+    location: "Riveon Lematematika 9 (1955), 45-48, English summary item 2"
+    relationship: background
+    note: "Original formulation of Erdős Problem #36."
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: adapts
+    note: >-
+      Upstream provenance for the core definitions (Overlap, MaxOverlap, M, MinOverlapQuotient)
+      and target theorem statements in FormalConjectures/ErdosProblems/36.lean; all proofs here
+      were developed independently in clean-room style.
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Google Gemini"
+      tool_setup: >-
+        Lean 4.36.0 with Mathlib (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842),
+        verified via lake build, #print axioms audit, and external leanchecker replay.
+  notes: >-
+    Developed and directed by meishijin10086 with AI assistance from Google Gemini. The checked
+    Solution proofs contain zero sorry, admit, native_decide, or custom axioms (the Challenge
+    module carries deliberate sorry placeholders as required by Comparator).
+
+review:
+  status: "unchecked"
+  notes: >-
+    Mechanically verified locally with lake build, lake env lean Check.lean, and leanchecker
+    using only [propext, Classical.choice, Quot.sound]. No independent human editorial review
+    is recorded prior to Palomar submission.

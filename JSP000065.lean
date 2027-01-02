@@ -1,1 +1,3 @@
-import JSP000065.Main
+module
+
+public import JSP000065.Main

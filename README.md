@@ -57,3 +57,7 @@ Every exported theorem in `Check.lean` depends strictly on `[propext, Classical.
 - **Mathematical solution**: Adam Henriksson, *The Erdős minimum overlap constant* (v1.1, Theorem 1 & Sections 4–5, [GitHub PDF](https://github.com/adkn-ox/erdos-number-theory-preprints/blob/913e1df5674aaaad1dd5d436ec832f59185d1acb/erdos-36/Erdos-36-minimum-overlap.pdf), [Zenodo record 24968876](https://zenodo.org/records/24968876/files/Overlap-Series.pdf); submitted in [TheJustinSunPrize/awards#5732](https://github.com/TheJustinSunPrize/awards/pull/5732)).
 - **Formal statement origin**: `google-deepmind/formal-conjectures` (`FormalConjectures/ErdosProblems/36.lean`).
 - **Lean 4 formalization**: Clean-room independent formalization by [`meishijin10086`](https://github.com/meishijin10086) in this personal repository with AI assistance (Google Gemini). No prior Lean formalization of Erdős Problem #36 was consulted or reused.
+
+## Palomar Registry Layout (`palomar` branch)
+
+This branch adds the Lean 4 `module` headers, `JSP000065Challenge.lean` (statement of record with deliberate `sorry` placeholders for Comparator), `JSP000065Solution.lean` (zero-`sorry` verified proof module), `comparator.json`, and `formalization.yaml`. All zero-`sorry` claims in this README refer specifically to the checked Solution proofs in `JSP000065/Main.lean` and `JSP000065Solution.lean`, whereas `JSP000065Challenge.lean` intentionally uses `sorry` as required by `leanprover/comparator`.
