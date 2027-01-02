@@ -66,7 +66,7 @@ noncomputable def erdos_36.variants.upper.answer : ℝ := 18284347037 / 48000000
 
 /-- Exact dyadic integer-coefficient series for the Erdős minimum overlap constant. -/
 noncomputable def erdos_36.answer : ℝ :=
-  1 - ∑' r : ℕ, ((8 * H (2 ^ r) - H (2 ^ (r + 1)) : ℕ) : ℝ) / (8 : ℝ) ^ (r + 1)
+  1 - ∑' r : ℕ, ((8 * H (2 ^ r) - H (2 ^ (r + 1)) : ℕ) : ℝ) / ((8 : ℕ) : ℝ) ^ (r + 1)
 
 theorem erdos_36_upper_exact :
     atTop.limsup MinOverlapQuotient ≤ 18284347037 / 48000000000 := by

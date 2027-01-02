@@ -2161,7 +2161,7 @@ lemma Hdyadic_antitone : Antitone Hdyadic := by
 (Adam Henriksson, `Erdos-36-minimum-overlap.pdf`, Theorem 1, eq. (1)):
 `c = 1 - ∑_{r=1}^∞ (8 H(2^{r-1}) - H(2^r)) / 8^r`. -/
 noncomputable def erdos_36.answer : ℝ :=
-  1 - ∑' r : ℕ, ((8 * H (2 ^ r) - H (2 ^ (r + 1)) : ℕ) : ℝ) / (8 : ℝ) ^ (r + 1)
+  1 - ∑' r : ℕ, ((8 * H (2 ^ r) - H (2 ^ (r + 1)) : ℕ) : ℝ) / ((8 : ℕ) : ℝ) ^ (r + 1)
 
 lemma erdos_36_answer_eq_iInf : erdos_36.answer = ⨅ r : ℕ, Hdyadic r := by
   set c := ⨅ r : ℕ, Hdyadic r
